@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<n1:statementData xmlns:earBase="http://schemas.nav.gov.hu/EAR/2.0/base" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:n1="http://schemas.nav.gov.hu/EAR/2.0/statement" xsi:schemaLocation="http://schemas.nav.gov.hu/EAR/2.0/statement">
+	<n1:statementInfo>
+		<earBase:vatIdentificationNumber>33333333</earBase:vatIdentificationNumber>
+		<earBase:statementMethod>BASE</earBase:statementMethod>
+		<earBase:statementFrequency>MONTHLY</earBase:statementFrequency>
+		<earBase:statementPeriodStart>2026-07-01</earBase:statementPeriodStart>
+		<earBase:statementPeriodEnd>2026-07-31</earBase:statementPeriodEnd>
+		<earBase:version>1</earBase:version>
+	</n1:statementInfo>
+	<n1:intraCommunitySupplyList>
+		<n1:intraCommunitySupplyItem>
+			<n1:countryCode>AT</n1:countryCode><!--Közösségen belüli értékesítés-->
+			<n1:buyerVatIdentificationNumber>U14900000</n1:buyerVatIdentificationNumber>
+			<n1:valueOfSupplyOfGoodsWithoutVAT>26468000</n1:valueOfSupplyOfGoodsWithoutVAT>
+		</n1:intraCommunitySupplyItem>
+		<n1:intraCommunitySupplyItem>
+			<n1:countryCode>AT</n1:countryCode><!--Közösségen belüli értékesítés-->
+			<n1:buyerVatIdentificationNumber>U63046126</n1:buyerVatIdentificationNumber>
+			<n1:valueOfSupplyOfGoodsWithoutVAT>U63000000</n1:valueOfSupplyOfGoodsWithoutVAT>
+		</n1:intraCommunitySupplyItem>
+		<n1:intraCommunitySupplyItem>
+			<n1:countryCode>BG</n1:countryCode><!--Közösségen belüli értékesítés közvetett vámjogi képviselő-->
+			<n1:buyerVatIdentificationNumber>175000000</n1:buyerVatIdentificationNumber>
+			<n1:valueOfSupplyOfGoodsWithoutVAT>5990000</n1:valueOfSupplyOfGoodsWithoutVAT>
+			<n1:uniqueMarking>INDIRECT_CUSTOMS_REPRESENTATIVE</n1:uniqueMarking>
+		</n1:intraCommunitySupplyItem>
+	</n1:intraCommunitySupplyList>
+	<n1:intraCommunityAcquisitionsOfGoodsList>
+		<n1:intraCommunityAcquisitionsOfGoodsItem>
+			<n1:countryCode>AT</n1:countryCode><!--Közösségen belüli beszerzés-->
+			<n1:customerVatIdentificationNumber>U44900000</n1:customerVatIdentificationNumber>
+			<n1:valueOfAcquisitionsOfGoodsWithoutVAT>3158000</n1:valueOfAcquisitionsOfGoodsWithoutVAT>
+		</n1:intraCommunityAcquisitionsOfGoodsItem>
+		<n1:intraCommunityAcquisitionsOfGoodsItem>
+			<n1:countryCode>BE</n1:countryCode><!--Közösségen belüli beszerzés-->
+			<n1:customerVatIdentificationNumber>0760000000</n1:customerVatIdentificationNumber>
+			<n1:valueOfAcquisitionsOfGoodsWithoutVAT>265000</n1:valueOfAcquisitionsOfGoodsWithoutVAT>
+		</n1:intraCommunityAcquisitionsOfGoodsItem>
+	</n1:intraCommunityAcquisitionsOfGoodsList>
+	<n1:intraCommunitySupplyOfServicesList>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>PL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>5220000000</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>245000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>PL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>6120000000</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>178000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>PL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>5920000000</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>379000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>PL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>5250000000</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>872000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>NL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>009000000B01</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>1135000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>NL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>808000000B01</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>5630000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>NL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>817000000B01</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>110000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+		<n1:intraCommunitySupplyOfServicesItem>
+			<n1:countryCode>NL</n1:countryCode><!--Közösségen belüli szolgáltatásnyújtás-->
+			<n1:customerVatIdentificationNumber>005000000B01</n1:customerVatIdentificationNumber>
+			<n1:valueOfSupplyOfServicesWithoutVAT>475000</n1:valueOfSupplyOfServicesWithoutVAT>
+		</n1:intraCommunitySupplyOfServicesItem>
+	</n1:intraCommunitySupplyOfServicesList>
+	<n1:intraCommunityAcquisitionsOfServicesList>
+		<n1:intraCommunityAcquisitionsOfServicesItem>
+			<n1:countryCode>RO</n1:countryCode><!--Közösségen belüli szolgáltatás igénybevétel-->
+			<n1:serviceProviderVatIdentificationNumber>19000000</n1:serviceProviderVatIdentificationNumber>
+			<n1:valueOfAcquisitionsOfServicesWithoutVAT>1308000</n1:valueOfAcquisitionsOfServicesWithoutVAT>
+		</n1:intraCommunityAcquisitionsOfServicesItem>
+		<n1:intraCommunityAcquisitionsOfServicesItem>
+			<n1:countryCode>RO</n1:countryCode><!--Közösségen belüli szolgáltatás igénybevétel adószám nem ismert-->
+			<n1:serviceProviderVatIdentificationNumber>0</n1:serviceProviderVatIdentificationNumber>
+			<n1:valueOfAcquisitionsOfServicesWithoutVAT>795000</n1:valueOfAcquisitionsOfServicesWithoutVAT>
+		</n1:intraCommunityAcquisitionsOfServicesItem>
+		<n1:intraCommunityAcquisitionsOfServicesItem>
+			<n1:countryCode>FR</n1:countryCode><!--Közösségen belüli szolgáltatás igénybevétel-->
+			<n1:serviceProviderVatIdentificationNumber>64400000000</n1:serviceProviderVatIdentificationNumber>
+			<n1:valueOfAcquisitionsOfServicesWithoutVAT>1978000</n1:valueOfAcquisitionsOfServicesWithoutVAT>
+		</n1:intraCommunityAcquisitionsOfServicesItem>
+	</n1:intraCommunityAcquisitionsOfServicesList>
+	<n1:movementOfCallOfStockList>
+		<n1:movementOfCallOfStockItem>
+			<n1:countryCode>SK</n1:countryCode><!--Vevői készletre történő kivitel-->
+			<n1:partnerCommunityTaxNumber>2020430000</n1:partnerCommunityTaxNumber>
+			<n1:transferCategory>NEW</n1:transferCategory>
+			<n1:transactionType>EXPORT_OF_CALL_OF_STOCK</n1:transactionType>
+		</n1:movementOfCallOfStockItem>
+		<n1:movementOfCallOfStockItem>
+			<n1:countryCode>SK</n1:countryCode><!--Vevői készletre történő kivitel-->
+			<n1:partnerCommunityTaxNumber>2020410000</n1:partnerCommunityTaxNumber>
+			<n1:transferCategory>NEW</n1:transferCategory>
+			<n1:transactionType>EXPORT_OF_CALL_OF_STOCK</n1:transactionType>
+		</n1:movementOfCallOfStockItem>
+		<n1:movementOfCallOfStockItem>
+			<n1:countryCode>SK</n1:countryCode><!--Vevői készletre történő kivitel-->
+			<n1:partnerCommunityTaxNumber>2020460000</n1:partnerCommunityTaxNumber>
+			<n1:transferCategory>NEW</n1:transferCategory>
+			<n1:transactionType>EXPORT_OF_CALL_OF_STOCK</n1:transactionType>
+		</n1:movementOfCallOfStockItem>
+	</n1:movementOfCallOfStockList>
+</n1:statementData>
